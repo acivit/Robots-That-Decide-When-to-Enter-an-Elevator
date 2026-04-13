@@ -1,0 +1,14 @@
+version: '3.11'
+
+services:
+  robots:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: elevators
+    ports:
+      - "8501:8501"
+    # volumes:
+    #   - .:/app
+    restart: "no"
+    command: python experimentation.py
